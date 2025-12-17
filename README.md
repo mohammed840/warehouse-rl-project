@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Warehouse Robot RL Project
+<img src="assets/header.svg" alt="Warehouse Robot RL" width="800"/>
 
 [![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![OpenAI Gym](https://img.shields.io/badge/OpenAI-Gym-0081A5?style=for-the-badge&logo=openai&logoColor=white)](https://gym.openai.com/)
